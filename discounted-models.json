@@ -1,20 +1,10 @@
 {
-  "updated_at": "2026-12-25T09:20:06Z",
+  "updated_at": "2026-12-25T20:35:40Z",
+  "discounted_model_count": 70,
+  "maximum_savings_pct": "52.0%",
   "source": "https://canrouter.ai/api/v1/public/models/discounted",
   "comparison": "https://canrouter.ai/openrouter-alternative",
   "models": [
-    {
-      "model": "MiniMax-M3.1-Flash",
-      "slug": "minimax/minimax-m3.1-flash",
-      "display_name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "currency": "USD",
-      "canrouter_input_per_1m": "0.072",
-      "openrouter_input_per_1m": "0.15",
-      "canrouter_output_per_1m": "0.288",
-      "openrouter_output_per_1m": "0.6",
-      "savings_pct": "52.0%"
-    },
     {
       "model": "MiniMax-M4",
       "slug": "minimax/minimax-m4",
@@ -208,6 +198,18 @@
       "savings_pct": "40.0%"
     },
     {
+      "model": "deepseek-v4-pro-0813",
+      "slug": "deepseek/deepseek-v4-pro-0813",
+      "display_name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "currency": "USD",
+      "canrouter_input_per_1m": "0.792",
+      "openrouter_input_per_1m": "1.32",
+      "canrouter_output_per_1m": "2.376",
+      "openrouter_output_per_1m": "3.96",
+      "savings_pct": "40.0%"
+    },
+    {
       "model": "gemini-3-flash-preview",
       "slug": "google/gemini-3-flash-preview",
       "display_name": "Google: Gemini 3 Flash Preview",
@@ -223,18 +225,6 @@
       "model": "gemini-3.1-flash-lite",
       "slug": "google/gemini-3.1-flash-lite",
       "display_name": "Google: Gemini 3.1 Flash Lite",
-      "provider": "google",
-      "currency": "USD",
-      "canrouter_input_per_1m": "0.15",
-      "openrouter_input_per_1m": "0.25",
-      "canrouter_output_per_1m": "0.9",
-      "openrouter_output_per_1m": "1.5",
-      "savings_pct": "40.0%"
-    },
-    {
-      "model": "gemini-3.1-flash-lite-preview",
-      "slug": "google/gemini-3.1-flash-lite-preview",
-      "display_name": "Google: Gemini 3.1 Flash Lite Preview",
       "provider": "google",
       "currency": "USD",
       "canrouter_input_per_1m": "0.15",
@@ -361,6 +351,18 @@
       "openrouter_input_per_1m": "0.6",
       "canrouter_output_per_1m": "1.8",
       "openrouter_output_per_1m": "3",
+      "savings_pct": "40.0%"
+    },
+    {
+      "model": "kimi-k3.2-flash",
+      "slug": "moonshotai/kimi-k3.2-flash",
+      "display_name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "currency": "USD",
+      "canrouter_input_per_1m": "0.18",
+      "openrouter_input_per_1m": "0.3",
+      "canrouter_output_per_1m": "0.72",
+      "openrouter_output_per_1m": "1.2",
       "savings_pct": "40.0%"
     },
     {
@@ -499,30 +501,6 @@
       "model": "gpt-5.2",
       "slug": "openai/gpt-5.2",
       "display_name": "OpenAI: GPT-5.2",
-      "provider": "openai",
-      "currency": "USD",
-      "canrouter_input_per_1m": "1.05",
-      "openrouter_input_per_1m": "1.75",
-      "canrouter_output_per_1m": "8.4",
-      "openrouter_output_per_1m": "14",
-      "savings_pct": "40.0%"
-    },
-    {
-      "model": "gpt-5.2-codex",
-      "slug": "openai/gpt-5.2-codex",
-      "display_name": "OpenAI: GPT-5.2-Codex",
-      "provider": "openai",
-      "currency": "USD",
-      "canrouter_input_per_1m": "1.05",
-      "openrouter_input_per_1m": "1.75",
-      "canrouter_output_per_1m": "8.4",
-      "openrouter_output_per_1m": "14",
-      "savings_pct": "40.0%"
-    },
-    {
-      "model": "gpt-5.3-codex",
-      "slug": "openai/gpt-5.3-codex",
-      "display_name": "OpenAI: GPT-5.3-Codex",
       "provider": "openai",
       "currency": "USD",
       "canrouter_input_per_1m": "1.05",
@@ -854,6 +832,18 @@
       "canrouter_output_per_1m": "0.96",
       "openrouter_output_per_1m": "1.2",
       "savings_pct": "20.0%"
+    },
+    {
+      "model": "MiniMax-M3.1-Flash",
+      "slug": "minimax/minimax-m3.1-flash",
+      "display_name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "currency": "USD",
+      "canrouter_input_per_1m": "0.072",
+      "openrouter_input_per_1m": "0.075",
+      "canrouter_output_per_1m": "0.288",
+      "openrouter_output_per_1m": "0.3",
+      "savings_pct": "4.0%"
     }
   ]
 }
