@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-24T21:03:05Z",
+  "updated_at": "2026-12-25T09:20:06Z",
   "source": "https://canrouter.ai/api/v1/public/models/discounted",
   "comparison": "https://canrouter.ai/openrouter-alternative",
   "models": [
+    {
+      "model": "MiniMax-M3.1-Flash",
+      "slug": "minimax/minimax-m3.1-flash",
+      "display_name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "currency": "USD",
+      "canrouter_input_per_1m": "0.072",
+      "openrouter_input_per_1m": "0.15",
+      "canrouter_output_per_1m": "0.288",
+      "openrouter_output_per_1m": "0.6",
+      "savings_pct": "52.0%"
+    },
     {
       "model": "MiniMax-M4",
       "slug": "minimax/minimax-m4",
@@ -842,18 +854,6 @@
       "canrouter_output_per_1m": "0.96",
       "openrouter_output_per_1m": "1.2",
       "savings_pct": "20.0%"
-    },
-    {
-      "model": "MiniMax-M3.1-Flash",
-      "slug": "minimax/minimax-m3.1-flash",
-      "display_name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "currency": "USD",
-      "canrouter_input_per_1m": "0.072",
-      "openrouter_input_per_1m": "0.075",
-      "canrouter_output_per_1m": "0.288",
-      "openrouter_output_per_1m": "0.3",
-      "savings_pct": "4.0%"
     }
   ]
 }
