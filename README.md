@@ -14,11 +14,12 @@ Prices are USD per **1 million tokens**. Both CanRouter input and output rates
 must be lower than OpenRouter's regular rates to appear here. Savings are the
 average of the input and output rate differences, matching the public comparison page.
 
-**Last price/list change:** 2026-12-25T20:35:40Z  
+**Last price/list change:** 2026-12-26T09:20:06Z  
 Prices are checked after each CanRouter pricing sync and verified weekly.
 
 | Model | Provider | CanRouter input | OpenRouter input | CanRouter output | OpenRouter output | Average savings |
 |---|---|---:|---:|---:|---:|---:|
+| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.1500 | $0.2880 | $0.6000 | 52.0% |
 | MiniMax: MiniMax M4 | minimax | $0.3840 | $0.8000 | $1.4880 | $3.1000 | 52.0% |
 | Anthropic: Claude Fable 5 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
 | Anthropic: Claude Fable 5.1 | anthropic | $6.0000 | $10.0000 | $30.0000 | $50.0000 | 40.0% |
@@ -88,7 +89,6 @@ Prices are checked after each CanRouter pricing sync and verified weekly.
 | Xiaomi: MiMo-V2.6-Flash | xiaomi | $0.0840 | $0.1400 | $0.1680 | $0.2800 | 40.0% |
 | MiniMax: MiniMax M2.5 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
 | MiniMax: MiniMax M3 | minimax | $0.2400 | $0.3000 | $0.9600 | $1.2000 | 20.0% |
-| MiniMax: MiniMax M3.1 Flash | minimax | $0.0720 | $0.0750 | $0.2880 | $0.3000 | 4.0% |
 
 OpenRouter prices come from CanRouter's existing pricing scraper. Availability and
 prices can change; the live comparison page is the authoritative current view.
